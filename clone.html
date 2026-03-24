@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="tk">
+<head>
+<meta charset="UTF-8">
+<title>VPN DÜKAN - Hacker Sary Ekran</title>
+<style>
+body {
+    margin: 0;
+    font-family: "Courier New", monospace;
+    background: #000;
+    color: #ffff00; /* Sary tekst */
+    overflow-x: hidden;
+}
+
+canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 25px;
+    border-bottom: 2px solid #ffff00;
+    text-shadow: 0 0 15px #ffff00, 0 0 30px #ff0;
+}
+h1 {
+    letter-spacing: 5px;
+    font-size: 50px;
+}
+
+/* Seller profile */
+.seller-profile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border: 2px solid #ffff00;
+    background: rgba(0,0,0,0.8);
+    padding: 20px;
+    margin: 30px auto;
+    border-radius: 12px;
+    max-width: 600px;
+    height: 420px;
+    box-shadow: 0 0 25px #ffff00;
+}
+.profile-photo-small {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: 2px solid #ffff00;
+    margin-bottom: 10px;
+    box-shadow: 0 0 10px #ffff00;
+}
+.halal-icon {
+    width: 30px;
+    height: 30px;
+    vertical-align: middle;
+    margin-left: 8px;
+}
+
+/* Social icons */
+.social-icons-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-top: 15px;
+}
+.social-icons-center a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    color: #ffff00;
+    font-size: 12px;
+}
+.social-icons-center img {
+    width: 40px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.social-icons-center img:hover {
+    transform: scale(1.2);
+    filter: drop-shadow(0 0 10px #ffff00);
+}
+
+/* VPN kartlar */
+.container {
+    padding: 30px;
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+.card {
+    border: 2px solid #ffff00;
+    background: rgba(0,0,0,0.85);
+    padding: 30px;
+    width: 250px;
+    border-radius: 12px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    text-align: center;
+    box-shadow: 0 0 15px #ffff00, 0 0 30px rgba(255,255,0,0.5);
+}
+.card:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 30px #ff0, 0 0 50px #ffff00, 0 0 100px rgba(255,255,0,0.4);
+}
+h2 {
+    margin-top: 0;
+    text-shadow: 0 0 10px #ff0;
+}
+
+/* Düwmeler */
+.btn {
+    background: transparent;
+    border: 2px solid #ffff00;
+    color: #ffff00;
+    padding: 12px 25px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 15px;
+    transition: 0.3s;
+    text-transform: uppercase;
+}
+.btn:hover {
+    background: #ffff00;
+    color: black;
+    box-shadow: 0 0 15px #ff0;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    border-top: 2px solid #ffff00;
+    margin-top: 40px;
+    text-shadow: 0 0 10px #ffff00;
+}
+</style>
+</head>
+<body>
+
+<canvas id="matrix"></canvas>
+
+<header>
+    <h1>VPN DÜKAN</h1>
+    <p>> Howpsuz • Çalt • Gizlin</p>
+</header>
+
+<div class="seller-profile">
+    <img src="https://cdn-icons-png.flaticon.com/512/17384/17384627.png" alt="VPN" class="profile-photo-small">
+    <h2>@Noblexen7 
+        <img src="https://cdn-icons-png.flaticon.com/512/7641/7641727.png" alt="Halal" class="halal-icon">
+    </h2>
+    <p>Telegram, YouTube, TikTok ýa Instagram arkaly habarlaşyň.</p>
+    <div class="social-icons-center">
+        <a href="https://t.me/Noblexen7" target="_blank">
+            <img src="https://cdn-icons-png.flaticon.com/512/2111/2111646.png" alt="Telegram">
+            Telegram
+        </a>
+        <a href="https://www.youtube.com/" target="_blank">
+            <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="YouTube">
+            YouTube
+        </a>
+        <a href="https://www.tiktok.com/" target="_blank">
+            <img src="https://cdn-icons-png.flaticon.com/512/2504/2504942.png" alt="TikTok">
+            TikTok
+        </a>
+        <a href="https://www.instagram.com/" target="_blank">
+            <img src="https://cdn-icons-png.flaticon.com/512/15713/15713420.png" alt="Instagram">
+            Instagram
+        </a>
+        <a href="https://t.me/your_king_echo" target="_blank">
+            <img src="https://cdn-icons-png.flaticon.com/512/3536/3536661.png" alt="Telegram Kanal">
+            Telegram kanal
+        </a>
+    </div>
+</div>
+
+<div class="container">
+    <div class="card">
+        <h2>3 GÜN VPN</h2>
+        <p>💰 15 TMT</p>
+        <a href="https://t.me/Noblexen7?start=3gun" target="_blank"><button class="btn">Satyn al</button></a>
+    </div>
+    <div class="card">
+        <h2>7 GÜN VPN</h2>
+        <p>💰 30 TMT</p>
+        <a href="https://t.me/Noblexen7?start=7gun" target="_blank"><button class="btn">Satyn al</button></a>
+    </div>
+    <div class="card">
+        <h2>30 GÜN VPN</h2>
+        <p>💰 120 TMT</p>
+        <a href="https://t.me/Noblexen7?start=30gun" target="_blank"><button class="btn">Satyn al</button></a>
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 VPN DÜKAN | Ähli hukuklar goralan</p>
+</footer>
+
+<script>
+/* MATRIX SARY SCREEN EFFECT */
+const canvas = document.getElementById("matrix");
+const ctx = canvas.getContext("2d");
+canvas.width = window.innerWidth;
+canvas.height = window.innerHeight;
+
+const letters = "01ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789";
+const fontSize = 14;
+const columns = canvas.width / fontSize;
+const drops = Array.from({length: columns}, () => 1);
+
+function draw() {
+    ctx.fillStyle = "rgba(0,0,0,0.05)";
+    ctx.fillRect(0,0,canvas.width,canvas.height);
+    ctx.fillStyle = "#ffff00"; // Sary harplar
+    ctx.font = fontSize + "px monospace";
+    for(let i=0; i<drops.length; i++){
+        const text = letters[Math.floor(Math.random()*letters.length)];
+        ctx.fillText(text, i*fontSize, drops[i]*fontSize);
+        if(drops[i]*fontSize > canvas.height && Math.random() > 0.975) drops[i] = 0;
+        drops[i]++;
+    }
+}
+setInterval(draw, 33);
+</script>
+
+</body>
+</html>
